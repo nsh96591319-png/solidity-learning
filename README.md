@@ -5,3 +5,4 @@ One-year Solidity learning log started on 2026-12-16. Public evidence, tests, an
 ## Days
 
 - [Day 1 - Day1Counter](day1-counter/README.md)
+- [Day 2 - Day2Scores](day2-scores/README.md)
