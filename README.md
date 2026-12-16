@@ -1,0 +1,7 @@
+# Solidity Learning
+
+One-year Solidity learning log started on 2026-12-16. Public evidence, tests, and failure cases.
+
+## Days
+
+- [Day 1 - Day1Counter](day1-counter/README.md)
