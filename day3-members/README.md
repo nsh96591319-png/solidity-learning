@@ -31,3 +31,9 @@ State checks belong before state changes. A failed `require` must leave the old 
 ## 한국어 요약
 
 2026-12-18, Solidity Day 3 기록입니다. 매핑, 구조체, enum을 공부했습니다. 같은 주소가 다시 가입하려 하면 `require`가 막고 기존 점수가 유지됩니다. 변수 이름 대소문자와 배열 인덱스 구분도 다시 고정했습니다.
+
+## PC execution check
+
+- Compiled and deployed in Remix VM on 2026-12-18.
+- `join(70)` succeeded and `myScore()` returned 70.
+- A second join attempt failed, and `myScore()` stayed 70.
